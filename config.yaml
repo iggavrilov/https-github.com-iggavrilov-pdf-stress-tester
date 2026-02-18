@@ -1,0 +1,17 @@
+base_url: "https://pdf-generator-dev-becnfpgth4e3h4bq.a02.azurefd.net/pt-ed-preview/care-after-a-bone-anchored-hearing-aid-baha-surgery-a-guide-for-caregivers?id=patientEducation-4de82e666f72cdecfd2ff1a7647c335d76682fd6&bynderPreviewMediaId=0BB368FB-4084-4FCF-81C392F4927DFCFA&spaceId=lib98re7zk1x&environmentId=develop"
+entry_id: "test"
+locale: "en-US"
+env: "master"
+
+concurrency: 20
+waves: 5
+
+timeout_ms: 30000
+wait_until: "selector"
+ready_selector: "text=Generating preview..."
+wait_mode: "hidden"
+
+headless: false
+
+artifacts:
+  output_dir: "artifacts"
